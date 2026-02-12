@@ -1,0 +1,87 @@
+2026-02-10 02:21:59 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AIGeneratedTweetToKafkaServiceApplication using Java 25.0.2 with PID 7676 (D:\workspace\demos\microservices-demo\ai-generated-tweet-to-kafka-service\target\classes started by cceli in D:\workspace\demos\microservices-demo)
+2026-02-10 02:21:59 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 02:22:00 WARN  [main] o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'AIGeneratedTweetToKafkaServiceApplication': Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.microservices.config.service.kafka.to.tweet.generated.ai.AIGeneratedTweetToKafkaServiceConfigData' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-02-10 02:22:00 INFO  [main] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-02-10 02:22:00 ERROR [main] o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.microservices.service.kafka.to.tweet.generated.ai.AIGeneratedTweetToKafkaServiceApplication required a bean of type 'com.microservices.config.service.kafka.to.tweet.generated.ai.AIGeneratedTweetToKafkaServiceConfigData' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'com.microservices.config.service.kafka.to.tweet.generated.ai.AIGeneratedTweetToKafkaServiceConfigData' in your configuration.
+
+2026-02-10 02:57:36 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AIGeneratedTweetToKafkaServiceApplication using Java 25.0.2 with PID 32944 (D:\workspace\demos\microservices-demo\ai-generated-tweet-to-kafka-service\target\classes started by cceli in D:\workspace\demos\microservices-demo)
+2026-02-10 02:57:36 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 02:57:37 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Started AIGeneratedTweetToKafkaServiceApplication in 0.558 seconds (process running for 1.143)
+2026-02-10 02:57:37 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AI Generated Tweet To Kafka Service Application
+2026-02-10 02:57:37 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Keywords: [Java, Microservices, Spring, Kafka, Elasticsearch]
+2026-02-10 03:04:56 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AIGeneratedTweetToKafkaServiceApplication using Java 25.0.2 with PID 32932 (D:\workspace\demos\microservices-demo\ai-generated-tweet-to-kafka-service\target\classes started by cceli in D:\workspace\demos\microservices-demo)
+2026-02-10 03:04:56 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 03:04:57 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Started AIGeneratedTweetToKafkaServiceApplication in 0.594 seconds (process running for 1.184)
+2026-02-10 03:04:57 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AI Generated Tweet To Kafka Service Application
+2026-02-10 03:04:57 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Keywords: [Java, Microservices, Spring, Kafka, Elasticsearch]
+2026-02-10 03:05:10 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AIGeneratedTweetToKafkaServiceApplication using Java 25.0.2 with PID 33368 (D:\workspace\demos\microservices-demo\ai-generated-tweet-to-kafka-service\target\classes started by cceli in D:\workspace\demos\microservices-demo)
+2026-02-10 03:05:10 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 03:05:10 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Started AIGeneratedTweetToKafkaServiceApplication in 0.67 seconds (process running for 1.933)
+2026-02-10 03:05:10 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AI Generated Tweet To Kafka Service Application
+2026-02-10 03:05:24 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AIGeneratedTweetToKafkaServiceApplication using Java 25.0.2 with PID 12412 (D:\workspace\demos\microservices-demo\ai-generated-tweet-to-kafka-service\target\classes started by cceli in D:\workspace\demos\microservices-demo)
+2026-02-10 03:05:24 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 03:05:24 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Started AIGeneratedTweetToKafkaServiceApplication in 1.024 seconds (process running for 2.027)
+2026-02-10 03:05:24 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AI Generated Tweet To Kafka Service Application
+2026-02-10 03:07:00 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AIGeneratedTweetToKafkaServiceApplication using Java 25.0.2 with PID 2436 (D:\workspace\demos\microservices-demo\ai-generated-tweet-to-kafka-service\target\classes started by cceli in D:\workspace\demos\microservices-demo)
+2026-02-10 03:07:00 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 03:07:01 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-02-10 03:07:01 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-10 03:07:01 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-10 03:07:01 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-10 03:07:01 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 754 ms
+2026-02-10 03:07:01 INFO  [main] o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-02-10 03:07:01 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-10 03:07:01 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-02-10 03:07:01 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Started AIGeneratedTweetToKafkaServiceApplication in 1.561 seconds (process running for 2.224)
+2026-02-10 03:07:01 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AI Generated Tweet To Kafka Service Application
+2026-02-10 03:07:01 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Keywords: [Java, Microservices, Spring, Kafka, Elasticsearch]
+2026-02-10 03:07:02 INFO  [RMI TCP Connection(3)-172.30.160.1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-10 03:07:02 INFO  [RMI TCP Connection(3)-172.30.160.1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-10 03:07:02 INFO  [RMI TCP Connection(3)-172.30.160.1] o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-02-10 03:07:24 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AIGeneratedTweetToKafkaServiceApplication using Java 25.0.2 with PID 1444 (D:\workspace\demos\microservices-demo\ai-generated-tweet-to-kafka-service\target\classes started by cceli in D:\workspace\demos\microservices-demo)
+2026-02-10 03:07:24 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 03:07:25 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-02-10 03:07:25 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-10 03:07:25 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-10 03:07:25 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-10 03:07:25 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 649 ms
+2026-02-10 03:07:25 INFO  [main] o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-02-10 03:07:25 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-10 03:07:25 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-02-10 03:07:25 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Started AIGeneratedTweetToKafkaServiceApplication in 1.394 seconds (process running for 2.004)
+2026-02-10 03:07:25 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AI Generated Tweet To Kafka Service Application
+2026-02-10 03:07:25 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Keywords: [Java, Microservices, Spring, Kafka, Elasticsearch]
+2026-02-10 03:07:25 INFO  [RMI TCP Connection(4)-172.30.160.1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-10 03:07:25 INFO  [RMI TCP Connection(4)-172.30.160.1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-10 03:07:25 INFO  [RMI TCP Connection(4)-172.30.160.1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-02-10 03:07:43 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AIGeneratedTweetToKafkaServiceApplication using Java 25.0.2 with PID 31520 (D:\workspace\demos\microservices-demo\ai-generated-tweet-to-kafka-service\target\classes started by cceli in D:\workspace\demos\microservices-demo)
+2026-02-10 03:07:43 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 03:07:43 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-02-10 03:07:43 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-10 03:07:43 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-10 03:07:43 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-10 03:07:44 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 734 ms
+2026-02-10 03:07:44 INFO  [main] o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-02-10 03:07:44 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-10 03:07:44 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-02-10 03:07:44 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Started AIGeneratedTweetToKafkaServiceApplication in 1.483 seconds (process running for 2.137)
+2026-02-10 03:07:44 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Starting AI Generated Tweet To Kafka Service Application
+2026-02-10 03:07:44 INFO  [main] c.m.d.a.g.t.t.k.s.AIGeneratedTweetToKafkaServiceApplication - Keywords: [Java, Microservices, Spring, Kafka, Elasticsearch]
+2026-02-10 03:07:45 INFO  [RMI TCP Connection(1)-172.30.160.1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-10 03:07:45 INFO  [RMI TCP Connection(1)-172.30.160.1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-02-10 03:07:45 INFO  [RMI TCP Connection(1)-172.30.160.1] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
