@@ -23,6 +23,7 @@
 		<java.version>25</java.version>
 		<mvn.compiler.plugin.version>3.15.0</mvn.compiler.plugin.version>
 		<lombok.version>1.18.38</lombok.version>
+		<httpclient5.version>5.4.1</httpclient5.version>
 	</properties>
 	<dependencyManagement>
 		<dependencies>
@@ -32,6 +33,11 @@
 					<version>${lombok.version}</version>
 					<scope>provided</scope> <!-- Use for compile-only tools which will be provided at runtime -->
 				</dependency>
+			<dependency>
+				<groupId>org.apache.httpcomponents.client5</groupId>
+				<artifactId>httpclient5</artifactId>
+				<version>${httpclient5.version}</version>
+			</dependency>
 		</dependencies>
 	</dependencyManagement>
 

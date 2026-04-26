@@ -52,6 +52,12 @@
                 spring-boot-starter-web
             </artifactId>
         </dependency>
+
+        <!--OPEN API REQUEST-->
+        <dependency>
+            <groupId>org.apache.httpcomponents.client5</groupId>
+            <artifactId>httpclient5</artifactId>
+        </dependency>
     </dependencies>
 
     <build>

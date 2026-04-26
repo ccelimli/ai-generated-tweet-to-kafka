@@ -22,4 +22,6 @@ import java.util.List;
 public class AIGeneratedTweetToKafkaServiceConfigData {
     private List<String> streamingDataKeywords;
     private int schedulerDurationInSeconds;
+    private String prompt;
+    private String keywordsPlaceholder;
 }
